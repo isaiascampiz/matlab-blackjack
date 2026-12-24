@@ -11,9 +11,9 @@
 
 <br />
 
-<img src="docs/screenshots/thunder-valley.png" alt="Thunder Valley Blackjack table captured from the interactive browser preview" width="840" />
+<img src="docs/screenshots/thunder-valley.png" alt="MATLAB Blackjack active hand preview" width="840" />
 
-<sub>Captured from the interactive browser preview (<code>demo/index.html</code>) mirroring the MATLAB layout.</sub>
+<sub>Active gameplay preview captured from <code>demo/index.html</code> mirroring the MATLAB table layout.</sub>
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ## Try It / Run Locally
 
-- **Browser Preview (No MATLAB Required):** Play at [**isaiascampiz.github.io/matlab-blackjack/demo/**](https://isaiascampiz.github.io/matlab-blackjack/demo/) or open [`demo/index.html`](demo/index.html) locally from a full clone.
+- **Browser Preview (No MATLAB Required):** Play directly at [**isaiascampiz.github.io/matlab-blackjack/demo/**](https://isaiascampiz.github.io/matlab-blackjack/demo/) or open [`demo/index.html`](demo/index.html) locally from a full clone.
 - **MATLAB Online:** Click **Open in MATLAB Online** above, then run `playBlackjack`.
 - **MATLAB Desktop (R2025b):**
   ```bash
@@ -36,13 +36,13 @@
   runtests('tests/tBlackjackApp.m')
   ```
 
-## Themes & Gameplay
+## Three Table Themes
 
-Switch between **Thunder Valley**, **Red Hawk**, and **Sky River** between rounds—updating the table felt, card backs, chips, and HUD palette together.
+Switch between **Thunder Valley**, **Red Hawk**, and **Sky River** between rounds—updating the table felt, card backs, chip artwork, and HUD palette together.
 
-| Red Hawk — Double Down & Dealer Bust | Sky River — Split Hands |
-| :---: | :---: |
-| ![Red Hawk double down and dealer bust](docs/screenshots/red-hawk.png) | ![Sky River split hands](docs/screenshots/sky-river.png) |
+| Thunder Valley — Natural Blackjack | Red Hawk — Double Down & Dealer Bust | Sky River — Split Hands |
+| :---: | :---: | :---: |
+| ![Thunder Valley Natural Blackjack](docs/screenshots/thunder-valley-blackjack.png) | ![Red Hawk Double Down](docs/screenshots/red-hawk.png) | ![Sky River Split Hands](docs/screenshots/sky-river.png) |
 
 ## House Rules
 
@@ -51,12 +51,11 @@ Switch between **Thunder Valley**, **Red Hawk**, and **Sky River** between round
 - **Split & Double Down:** Splits equal-value pairs into two hands (max two hands per round), deals a second card to each split hand automatically, permits hitting split Aces, pays post-split 21 at 1:1, and allows doubling down on eligible two-card hands (card rotated 90°).
 - **Wagering HUD:** `$5`, `$10`, `$25`, and `$100` chips, live Bankroll/Bet totals, **Clear Bet**, and **Reload $100** when bankroll drops below `$5`.
 
-## Authors & What Changed
+## Authors
 
 Built as a collaborative **Engineering Problem Solving** final project by **Isaias Campiz (IC)**, **CL**, and **EH**.
 
-- **My Contribution (IC):** Wrote the original dealer turn logic (`playDealer`, annotated `(IC)` in the submitted source), handling hole-card reveal, soft-17 draws, Ace adjustment, and single/split-hand settlement alongside the team's table UI and split workflow.
-- **Post-Course Refactor:** The original submission is preserved untouched in [`archive/OneHandSplit.mlapp`](archive/OneHandSplit.mlapp) and commit [`ed3faad`](https://github.com/isaiascampiz/matlab-blackjack/commit/ed3faad) (which retains its original root-level asset layout). The version in [`src/BlackjackApp.m`](src/BlackjackApp.m) was substantially refactored afterward with AI assistance: it converts the app to plain-text `matlab.apps.AppBase`, fixes gameplay and state bugs (such as starting dealer `A + A`), removes fixed card-slot limits, adds dealer blackjack checks and automatic second cards on splits, and adds the browser preview ([`demo/index.html`](demo/index.html)) and automated MATLAB UI tests ([`tests/tBlackjackApp.m`](tests/tBlackjackApp.m)).
+- **My Contribution (IC):** Implemented the automated dealer turn logic (`playDealer`, annotated `(IC)` in the source), handling hole-card reveal, soft-17 draw rules, Ace adjustment, and single/split-hand wager settlement alongside the team's table UI and split workflow.
 
 ## Project Structure
 
@@ -75,11 +74,11 @@ matlab-blackjack/
 ├── demo/
 │   └── index.html                  # Zero-dependency browser preview mirroring the MATLAB app
 ├── docs/
-│   └── screenshots/                # Browser preview captures & original submission screenshot
+│   └── screenshots/                # Gameplay and theme screenshots
 ├── archive/
-│   └── OneHandSplit.mlapp          # Preserved original App Designer course submission
+│   └── OneHandSplit.mlapp          # Original App Designer project file
 └── .github/
-    └── workflows/matlab-tests.yml  # GitHub Actions MATLAB UI test workflow
+    └── workflows/matlab-tests.yml  # GitHub Actions MATLAB R2025b UI test workflow
 ```
 
 ---

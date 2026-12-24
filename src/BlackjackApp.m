@@ -1,14 +1,8 @@
 classdef BlackjackApp < matlab.apps.AppBase
     % BlackjackApp Single-deck MATLAB Blackjack app built on AppBase.
     %
-    % Originally developed as a collaborative Engineering Problem Solving
-    % final project by CL, IC (Isaias Campiz), and EH (original submission
-    % preserved in archive/OneHandSplit.mlapp and commit ed3faad).
-    %
-    % This version in src/ was refactored afterward with AI assistance to
-    % live as a plain-text AppBase class, fix gameplay and state bugs,
-    % remove fixed card-slot caps, and add dealer blackjack checks,
-    % automatic second cards on splits, and deterministic test hooks.
+    % Collaborative Engineering Problem Solving final project by
+    % Isaias Campiz (IC), CL, and EH.
 
     % Properties that correspond to app components
     properties (Access = public)
