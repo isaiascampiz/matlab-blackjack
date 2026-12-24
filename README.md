@@ -51,11 +51,11 @@ Switch between **Thunder Valley**, **Red Hawk**, and **Sky River** between round
 - **Split & Double Down:** Splits equal-value pairs into two hands (max two hands per round), deals a second card to each split hand automatically, permits hitting split Aces, pays post-split 21 at 1:1, and allows doubling down on eligible two-card hands (card rotated 90°).
 - **Wagering HUD:** `$5`, `$10`, `$25`, and `$100` chips, live Bankroll/Bet totals, **Clear Bet**, and **Reload $100** when bankroll drops below `$5`.
 
-## Authors
+## Credits
 
-Built as a collaborative **Engineering Problem Solving** final project by **Isaias Campiz (IC)**, **CL**, and **EH**.
+Originally built as a 3-person team final project for **Engineering Problem Solving**.
 
-- **My Contribution (IC):** Implemented the automated dealer turn logic (`playDealer`, annotated `(IC)` in the source), handling hole-card reveal, soft-17 draw rules, Ace adjustment, and single/split-hand wager settlement alongside the team's table UI and split workflow.
+- **My Contribution (Isaias Campiz):** Implemented the automated dealer turn logic (`playDealer`), including hole-card reveal, soft-17 draw rules, Ace adjustment, and single/split-hand wager settlement, alongside the team's table UI and split workflow.
 
 ## Project Structure
 
@@ -75,8 +75,6 @@ matlab-blackjack/
 │   └── index.html                  # Zero-dependency browser preview mirroring the MATLAB app
 ├── docs/
 │   └── screenshots/                # Gameplay and theme screenshots
-├── archive/
-│   └── OneHandSplit.mlapp          # Original App Designer project file
 └── .github/
     └── workflows/matlab-tests.yml  # GitHub Actions MATLAB R2025b UI test workflow
 ```

@@ -1,8 +1,7 @@
 classdef BlackjackApp < matlab.apps.AppBase
     % BlackjackApp Single-deck MATLAB Blackjack app built on AppBase.
     %
-    % Collaborative Engineering Problem Solving final project by
-    % Isaias Campiz (IC), CL, and EH.
+    % Originally built as a 3-person Engineering Problem Solving team final project.
 
     % Properties that correspond to app components
     properties (Access = public)
@@ -445,7 +444,7 @@ classdef BlackjackApp < matlab.apps.AppBase
             app.updateReloadButton();
         end
 
-        function playDealer(app) % (IC)
+        function playDealer(app)
             % Reveal dealer hole card, hit on soft 17 or below, and settle bets.
             app.isBusy = true;
             app.setActionButtonsEnabled('off');
