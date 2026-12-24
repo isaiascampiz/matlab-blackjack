@@ -1,8 +1,15 @@
-# MATLAB temporary and generated files
+# MATLAB temporary, autosave, and build files
 *.asv
 *.m~
+*.autosave
+*.log
+*.mex*
+*.mlappinstall
 slprj/
 codegen/
+resources/project/
+test-results/
+
 # Operating system files
 .DS_Store
 Thumbs.db
